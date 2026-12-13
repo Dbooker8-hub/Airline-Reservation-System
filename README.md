@@ -54,13 +54,11 @@ This project was originally connected to a live Microsoft Azure MySQL Flexible S
 To run this project, you will need to provision your own local or cloud MySQL database (Instructions below).
 
 ⚙️ How to Run the Project
-1. Set up the Database:
-
-* Ensure you have a MySQL server running (either locally via XAMPP/MySQL Workbench, or a new cloud instance).
+1. Ensure you have a MySQL server running (either locally via XAMPP/MySQL Workbench, or a new cloud instance).
 
 * Create a database named cis3270db.
 
-* [Insert a note here if you have a SQL export file, e.g., "Run the schema.sql file found in the /database folder to create the necessary tables."]
+* Run the schema.sql file found in the /database folder. This script will automatically create all necessary tables and populate the flights catalog with sample data.
 
 2. Update the Connection Settings:
 
