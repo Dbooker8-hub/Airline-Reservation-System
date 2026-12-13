@@ -1,4 +1,4 @@
-AAirline Reservation System
+Airline Reservation System
 A comprehensive desktop application that simulates an airline reservation system (similar to Expedia). This project demonstrates advanced Object-Oriented Programming (OOP) principles, cloud database integration, and GUI development.
 
 🚀 Features
