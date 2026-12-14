@@ -1,7 +1,7 @@
 Airline Reservation System
 A comprehensive desktop application that simulates an airline reservation system (similar to Expedia). This project demonstrates advanced Object-Oriented Programming (OOP) principles, cloud database integration, and GUI development.
 
-🚀 Features
+ Features
 * User Authentication: Secure registration and login with password recovery via security questions.
 
 * Role-Based Access Control: Distinct interfaces and privileges for Customer and Admin users (utilizing Java Inheritance and Polymorphism).
@@ -24,7 +24,7 @@ A comprehensive desktop application that simulates an airline reservation system
 
 * Data Persistence: User accounts and reservations are saved to a cloud-hosted database, ensuring data is retained across sessions.
 
-🛠️ Technologies Used
+ Technologies Used
 * Language: Java
 
 * GUI: JavaFX with Scene Builder (FXML)
@@ -37,7 +37,7 @@ A comprehensive desktop application that simulates an airline reservation system
 
 * Security: Azure Key Vault (for secure credential management)
 
-🏗️ Architecture & OOP Concepts
+ Architecture & OOP Concepts
 * The application is built using a multi-class, layered architecture:
 
 * VO (Value Object) Package: Contains the data models. Utilizes Abstraction (User abstract class), Inheritance (Admin and Customer extend User), and Encapsulation (private fields with getters/setters).
@@ -48,12 +48,12 @@ A comprehensive desktop application that simulates an airline reservation system
 
 * org.example.group2_project: Contains the JavaFX Controllers (AdminController, CustomerDashboardController, etc.) and the main application entry point (Launcher.java).
 
-⚠️ Note on the Live Database
+ Note on the Live Database
 This project was originally connected to a live Microsoft Azure MySQL Flexible Server. Because this was hosted on an Azure for Students subscription, the cloud database has been disabled now that the course has ended and credits have expired.
 
 To run this project, you will need to provision your own local or cloud MySQL database (Instructions below).
 
-⚙️ How to Run the Project
+ How to Run the Project
 1. Ensure you have a MySQL server running (either locally via XAMPP/MySQL Workbench, or a new cloud instance).
 
 * Create a database named cis3270db.
@@ -72,7 +72,7 @@ To run this project, you will need to provision your own local or cloud MySQL da
 
 * Run the Launcher.java file to start the JavaFX application.
 
-👥 Contributors
+ Contributors
 This project was built using a Vertical Slice Architecture, where each team member was responsible for the full-stack development (Frontend GUI, Backend Logic, and Database Integration) of their assigned module.
 
 * Dylan Booker – Flight Catalog, Management & Cloud Infrastructure
@@ -87,7 +87,7 @@ This project was built using a Vertical Slice Architecture, where each team memb
 
   * Created the FlightDao for parameterized JDBC queries and FlightService for business logic.
 
-* Grace – Authentication, Security & Splash Module
+* Grace Harris – Authentication, Security & Splash Module
 
   * Developed the Splash Screen, Main Menu, Login, and Registration GUIs.
 
